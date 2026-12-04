@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %} About {% endblock %}
+{% block content %}
+
+<div class="main" style="background-image: url(static/img/homecover.png);">
+<div class="bt"><a href="{% url 'destination' %}"><button type="button" class="btn-outline theme-primary">EXPLORE DESTINATIONS</button></a>   
+    <a href="{% url 'packages' %}"><button type="button" class="btn-reverse theme-primary">PACKAGES</button></a></div>    
+</div>
+
+{% endblock %}

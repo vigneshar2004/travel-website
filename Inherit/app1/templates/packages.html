@@ -1,0 +1,119 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Packages{% endblock %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'pack.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="package-container">
+
+    <!-- Navigation Tabs -->
+    <ul class="package-tabs">
+        <li>
+            <button class="hi active" onclick="showTrips('domestic', this)">
+                DOMESTIC TRIPS
+            </button>
+        </li>
+
+        <li>
+            <button class="hi" onclick="showTrips('international', this)">
+                INTERNATIONAL TRIPS
+            </button>
+        </li>
+    </ul>
+
+    <!-- Domestic Trips -->
+    <div id="domestic" class="trip-content active-content">
+
+        <h2>Explore Domestic Destinations</h2>
+        <p>Discover the beauty of India with our exciting travel packages.</p>
+
+        <div class="trip-cards">
+
+            <div class="trip-card">
+                <img src="{% static 'img/munnar.jpg' %}" alt="Munnar">
+                <h3>Munnar, Kerala</h3>
+                <p>Explore beautiful tea plantations and misty mountains.</p>
+                <h4>₹5,999 / person</h4>
+            </div>
+
+            <div class="trip-card">
+                <img src="{% static 'img/goa.jpg' %}" alt="Goa">
+                <h3>Goa</h3>
+                <p>Enjoy beautiful beaches and exciting adventures.</p>
+                <h4>₹8,999 / person</h4>
+            </div>
+
+            <div class="trip-card">
+                <img src="{% static 'img/manali.jpg' %}" alt="Manali">
+                <h3>Manali, Himachal Pradesh</h3>
+                <p>Experience snow-covered mountains and scenic valleys.</p>
+                <h4>₹9,999 / person</h4>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- International Trips -->
+    <div id="international" class="trip-content">
+
+        <h2>Explore International Destinations</h2>
+        <p>Discover amazing destinations and unforgettable experiences around the world.</p>
+
+        <div class="trip-cards">
+
+            <div class="trip-card">
+                <img src="{% static 'img/dubai.jpg' %}" alt="Dubai">
+                <h3>Dubai</h3>
+                <p>Explore modern architecture, desert safaris and luxury experiences.</p>
+                <h4>₹35,999 / person</h4>
+            </div>
+
+            <div class="trip-card">
+                <img src="{% static 'img/maldives.jpg' %}" alt="Maldives">
+                <h3>Maldives</h3>
+                <p>Enjoy crystal-clear waters and beautiful island resorts.</p>
+                <h4>₹45,999 / person</h4>
+            </div>
+
+            <div class="trip-card">
+                <img src="{% static 'img/paris.jpg' %}" alt="Paris">
+                <h3>Paris, France</h3>
+                <p>Experience romantic streets, iconic landmarks and culture.</p>
+                <h4>₹65,999 / person</h4>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<!-- JavaScript -->
+<script>
+    function showTrips(trip, button) {
+
+        // Hide all trip sections
+        document.querySelectorAll('.trip-content').forEach(section => {
+            section.classList.remove('active-content');
+        });
+
+        // Remove active styling from all buttons
+        document.querySelectorAll('.hi').forEach(btn => {
+            btn.classList.remove('active');
+        });
+
+        // Display selected trip section
+        document.getElementById(trip).classList.add('active-content');
+
+        // Highlight selected button
+        button.classList.add('active');
+    }
+</script>
+
+{% endblock %}
