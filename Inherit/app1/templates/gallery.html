@@ -1,1 +1,35 @@
+{% extends 'base.html' %}
 {% load static %}
+{% block title %}Gallery{% endblock %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'gal.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="column">
+        <img src="https://img.magnific.com/free-photo/beautiful-girl-standing-boat-looking-mountains-ratchaprapha-dam-khao-sok-national-park-surat-thani-province-thailand_335224-849.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+        <img src="https://hblimg.mmtcdn.com/content/hubble/img/bali/mmt/destination/m_bali_l_393_629.jpg" alt="">
+        <img src="https://static.independent.co.uk/2023/08/02/10/iStock-1248448159%20%281%29.jpg" alt="">
+        <img src="https://www.clubmahindra.com/blog/media/section_images/internatio-3c7708bf333b9cd.jpg" alt="">
+    </div>
+    <div class="column">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/6e/a9/b0/caption.jpg?w=1200&h=-1&s=1" alt="">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdLReCs7sKT1TVX6l5G2yqd12JHpKM85iLJMuOmxGWlQy-i6Fq6rOeIAo&s=10" alt="">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ_9kUJ0Ppf_oc4QC3G-6yiFR1n0FuSkM0eUqeM8lAEQ&s=10" alt="">
+        <img src="https://destinationworld.in/admin_destination_world/uploads/1108044292_bangkok.webp" alt="">
+    </div>
+    <div class="column">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOfBeqY2DqQeRNE8bVWmQgE-ompp2EbvbFs8AggBvXd-BFDPhBvkRNyz9t&s=10" alt="">
+        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1200&q=85" alt="">
+        <img src="https://plus.unsplash.com/premium_photo-1661962660197-6c2430fb49a6?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLFqAsbOOtKj4Ps-PQPxmemN-zYrTSxGFlxxtaR7kHicEavuzpIDTeAMZh&s=10" alt="">
+    </div>
+    <div class="column">
+        <img src="https://assets.cntraveller.in/photos/68142fc7278c35f36eb3ffe9/4:3/w_6664,h_4998,c_limit/GettyImages-1567495056.jpg" alt="">
+        <img src="https://www.asparkholidays.com/uploads/45331_palaces-heaven-on-earth-1.jpg" alt="">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQx0hRkjQutWqgUnFB2F_0muVlh4_LyR9rpA9iJFNg152oql62jRaTacc&s=10" alt="">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0jTp3rVs5LDECHnow3Jj09wEXxmB692-rr6eR5kVDCBJ34GJyaEHR1F42&s=10" alt="">
+    </div>
+</div>
+{% endblock %}

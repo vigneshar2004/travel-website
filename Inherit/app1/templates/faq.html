@@ -1,2 +1,15 @@
+{% extends 'base.html' %}
 {% load static %}
-{%  %}
+{% block title %} Destinations {% endblock %}
+{% block content %}
+<h2 style="justify-self: center;height: 150px;font-size: 150px;">FAQ</h2>
+<select name="QA" id="QA" style="position: relative;left: 680px;padding: 50px;background-color: black;margin-top: 150px;">
+<option value="">Choose a query</option>
+<option value="plan">How can I plan my trip through JUNIFER?</option>
+<option value="packages">Do you provide domestic and international travel packages?</option>
+<option value="customize">Can I customize my travel itinerary?</option>
+<option value="solo">Do you offer group and solo travel packages?</option>
+<option value="modify">Can I modify my booking after confirmation?</option>
+<option value="cancel">What is your cancellation policy?</option>
+</select>
+{% endblock %}
